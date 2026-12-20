@@ -1,0 +1,29 @@
+# The Yardwatch Gateway as a Home Assistant add-on. The version is set by deploy/ha/publish.sh.
+name: Yardwatch Gateway
+version: "0.2.69"
+slug: yardwatch_gateway
+description: Watches your Cameras for Yardwatch, on the Home Assistant you have already
+url: https://github.com/calvinmuller/yardwatch-ha
+arch:
+  - amd64
+  - aarch64
+image: ghcr.io/calvinmuller/{arch}-yardwatch-gateway
+startup: services
+boot: auto
+# Cameras are found by broadcast on the home's network, and the tunnel to Yardwatch is the host's.
+host_network: true
+privileged:
+  - NET_ADMIN
+devices:
+  - /dev/net/tun
+# The last minute of every Camera, rewritten all day, is kept in RAM.
+tmpfs: true
+# The setup page, in the sidebar: for Home Assistant's administrators only.
+ingress: true
+ingress_port: 8099
+panel_icon: mdi:cctv
+panel_title: Yardwatch
+panel_admin: true
+# Home Assistant's own broker, so that Yardwatch shows in Home Assistant with nothing typed in.
+services:
+  - mqtt:want
