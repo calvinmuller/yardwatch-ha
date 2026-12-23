@@ -21,6 +21,18 @@ Cameras, Armed state and Escalations show in Home Assistant under MQTT, with not
 Console's Home Assistant page says that the add-on is connected. What is set on that page is not used
 by this Gateway.
 
+With **Activity** on in the Console, each Camera also has **Person seen**, **Vehicle seen** and
+**Animal seen**, with the latest picture of each, for what was on your property, whether the Home is
+Armed or not:
+
+- A sensor goes off 2 minutes after somebody was last seen moving. That doesn't mean that nobody is
+  there: somebody who sits still isn't seen.
+- They come some seconds after the movement, and can be wrong, as a dog can look like a person at
+  night. Don't let them open a gate or disarm anything.
+- The street is left out, once you have drawn it as a Zone of the Camera.
+- Whoever can read the broker can see them. Turning Activity off takes the pictures from the broker, but
+  not copies that your automations saved or sent on.
+
 ## What it needs
 
 - A 64-bit Home Assistant OS or Supervised install (amd64 or aarch64, such as a Raspberry Pi 4 or 5).
