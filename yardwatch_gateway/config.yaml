@@ -1,6 +1,6 @@
 # The Yardwatch Gateway as a Home Assistant add-on. The version is set by deploy/ha/publish.sh.
 name: Yardwatch Gateway
-version: "0.2.134"
+version: "0.2.135"
 slug: yardwatch_gateway
 description: Watches your Cameras for Yardwatch, on the Home Assistant you have already
 url: https://github.com/calvinmuller/yardwatch-ha
