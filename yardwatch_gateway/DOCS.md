@@ -33,6 +33,10 @@ Armed or not:
 - Whoever can read the broker can see them. Turning Activity off takes the pictures from the broker, but
   not copies that your automations saved or sent on.
 
+Each gate and garage door that you marked "tell me if it's left open" in a Camera's Zones, and showed
+Yardwatch shut, has a sensor that says **Open** or **Closed**, with since when. It goes by sight: it is some
+seconds late, it can miss a short opening, and it can be wrong. Don't let it lock or arm anything.
+
 ## What it needs
 
 - A 64-bit Home Assistant OS or Supervised install (amd64 or aarch64, such as a Raspberry Pi 4 or 5).
