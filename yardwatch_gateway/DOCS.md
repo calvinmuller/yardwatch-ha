@@ -37,6 +37,23 @@ Each gate and garage door that you marked "tell me if it's left open" in a Camer
 Yardwatch shut, has a sensor that says **Open** or **Closed**, with since when. It goes by sight: it is some
 seconds late, it can miss a short opening, and it can be wrong. Don't let it lock or arm anything.
 
+## Live video on a dashboard
+
+While Home Assistant is connected, each Camera has a **Live video address** under its device's
+diagnostics. To show a Camera on a dashboard:
+
+1. Copy that address.
+2. In **Settings**, **Devices & services**, add the integration **Generic Camera**, and paste the address
+   as the stream source. If it asks for the RTSP transport protocol, choose TCP.
+3. Add the new camera to a dashboard with a Picture entity card, with its camera view on **live**.
+
+- The address works only on the computer that runs Home Assistant. Treat it as a password: whoever has it
+  there can watch.
+- It has the Camera's sound, if audio is on in the Camera's own app. Whoever watches can hear people talk
+  nearby, so think of your visitors and neighbours. Yardwatch's detection doesn't use the sound.
+- Most Ezviz Cameras send H.265, which some browsers can't play.
+- The Camera sends this video only while somebody watches.
+
 ## What it needs
 
 - A 64-bit Home Assistant OS or Supervised install (amd64 or aarch64, such as a Raspberry Pi 4 or 5).
