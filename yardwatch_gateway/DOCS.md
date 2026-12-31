@@ -1,6 +1,6 @@
 # Yardwatch Gateway
 
-The Yardwatch Gateway watches your Cameras, sends movement with a person in it while the Home is Armed to Yardwatch, and
+The Yardwatch Gateway watches your Cameras, sends what moves while the Home is Armed to Yardwatch, and
 tells Home Assistant about it. This add-on runs the Gateway on your Home Assistant, instead of on a
 Yardwatch box.
 
