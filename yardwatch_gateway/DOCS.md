@@ -37,6 +37,11 @@ Each gate and garage door that you marked "tell me if it's left open" in a Camer
 Yardwatch shut, has a sensor that says **Open** or **Closed**, with since when. It goes by sight: it is some
 seconds late, it can miss a short opening, and it can be wrong. Don't let it lock or arm anything.
 
+Each **Routine** that you gave **Tell Home Assistant** is an event of the Gateway, by the Routine's name,
+each time that it runs: with what started it, when, and at which Camera. Begin an automation from it to
+switch on a light, for instance. One that would come more than 2 minutes late isn't sent. It goes by
+sight too: don't let it open, lock or disarm anything.
+
 ## Live video on a dashboard
 
 While Home Assistant is connected, each Camera has a **Live video address** under its device's
